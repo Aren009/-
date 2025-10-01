@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Детский магазин одежды (0-6 лет)</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">KidsWear</div>
+      <ul class="nav-links">
+        <li><a href="#products">Товары</a></li>
+        <li><a href="#cart">Корзина <span id="cart-count" aria-live="polite">0</span></a></li>
+      </ul>
+      <div class="register">
+        <button id="register-btn" class="register-btn">Регистрация</button>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <section class="hero">
+      <h1>Одежда для малышей до 6 лет</h1>
+      <p>Большой выбор качественной и стильной одежды для детей. Скидка 5% на все товары!</p>
+    </section>
+    <section id="products" aria-labelledby="products-title">
+      <h2 id="products-title">Каталог товаров</h2>
+      <div class="product-list" id="product-list"></div>
+    </section>
+    <section id="cart" aria-labelledby="cart-title">
+      <h2 id="cart-title">Ваша корзина</h2>
+      <div id="cart-items"></div>
+      <div id="cart-summary"></div>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2025 KidsWear. Все права защищены.</p>
+  </footer>
+
+  <!-- Modal for product image -->
+  <div id="modal">
+    <div id="modal-content"></div>
+  </div>
+
+  <!-- Registration Modal -->
+  <div id="register-modal">
+    <form id="register-form" autocomplete="off">
+      <div id="register-modal-content">
+        <button id="register-modal-close" type="button" aria-label="Закрыть">&times;</button>
+        <h2>Регистрация</h2>
+        <label for="reg-name">Имя</label>
+        <input type="text" id="reg-name" name="name" required>
+        <label for="reg-email">Email</label>
+        <input type="email" id="reg-email" name="email" required>
+        <label for="reg-password">Пароль</label>
+        <input type="password" id="reg-password" name="password" required>
+        <button type="submit">Зарегистрироваться</button>
+      </div>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
